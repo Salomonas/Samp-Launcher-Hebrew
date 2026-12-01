@@ -18,3 +18,4 @@
 
 **קרדיט:**
 * תודה מיוחדת ל-[@JewishSamp](https://www.youtube.com/@JewishSamp)
+<img width="1043" height="576" alt="image" src="https://github.com/user-attachments/assets/82e24f25-dda3-4f7f-8294-07f8c471673b" />
